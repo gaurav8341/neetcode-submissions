@@ -224,6 +224,7 @@ Data Structures & Algorithms/
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gaurav8341/neetcode-submissions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/gaurav8341/neetcode-submissions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
@@ -243,6 +244,7 @@ Data Structures & Algorithms/
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/gaurav8341/neetcode-submissions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/gaurav8341/neetcode-submissions/tree/master/0383-ransom-note) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/gaurav8341/neetcode-submissions/tree/master/3120-count-the-number-of-special-characters-i) |
