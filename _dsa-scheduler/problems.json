@@ -1100,7 +1100,7 @@
         "id": 1,
         "title": "Two Sum",
         "url": "https://leetcode.com/problems/two-sum/",
-        "solved": false,
+        "solved": true,
         "last_reviewed": null
       },
       {
