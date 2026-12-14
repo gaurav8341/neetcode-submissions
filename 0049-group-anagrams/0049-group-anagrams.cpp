@@ -1,16 +1,16 @@
 class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
-        map<string, vector<string>> anagrams_groups;
+        unordered_map<string, vector<string>> anagrams_groups;
         vector<vector<string>> anagrams;
-        for(auto& it : strs){
+        for(string it : strs){
             string sorted = it;
             std::sort(sorted.begin(), sorted.end());
             anagrams_groups[sorted].push_back(it);
         }
 
-        for(const auto &[key, val]: anagrams_groups){
-            anagrams.push_back(val);
+        for(const auto &it: anagrams_groups){
+            anagrams.push_back(it.second);
         }
 
         return anagrams;
