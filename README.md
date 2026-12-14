@@ -225,6 +225,7 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gaurav8341/neetcode-submissions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/gaurav8341/neetcode-submissions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
@@ -232,6 +233,7 @@ Data Structures & Algorithms/
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/gaurav8341/neetcode-submissions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/gaurav8341/neetcode-submissions/tree/master/0383-ransom-note) |
 | [3093-longest-common-suffix-queries](https://github.com/gaurav8341/neetcode-submissions/tree/master/3093-longest-common-suffix-queries) |
@@ -245,6 +247,7 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/gaurav8341/neetcode-submissions/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/gaurav8341/neetcode-submissions/tree/master/0383-ransom-note) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/gaurav8341/neetcode-submissions/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -283,6 +286,7 @@ Data Structures & Algorithms/
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/gaurav8341/neetcode-submissions/tree/master/0242-valid-anagram) |
 ## Union-Find
 |  |
