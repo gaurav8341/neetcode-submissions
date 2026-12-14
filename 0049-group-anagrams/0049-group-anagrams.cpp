@@ -4,6 +4,7 @@ public:
         unordered_map<string, vector<string>> anagrams_groups;
         vector<vector<string>> anagrams;
         anagrams.reserve(strs.size());
+        anagrams_groups.reserve(strs.size());
         for(string it : strs){
             string sorted = it;
             std::sort(sorted.begin(), sorted.end());
