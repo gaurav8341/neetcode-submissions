@@ -3,6 +3,7 @@ public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         unordered_map<string, vector<string>> anagrams_groups;
         vector<vector<string>> anagrams;
+        anagrams.reserve(strs.size());
         for(string it : strs){
             string sorted = it;
             std::sort(sorted.begin(), sorted.end());
