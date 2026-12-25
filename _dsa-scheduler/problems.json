@@ -187,7 +187,7 @@
         "id": 787,
         "title": "Cheapest Flights Within K Stops",
         "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
-        "solved": false,
+        "solved": true,
         "last_reviewed": null
       }
     ],
