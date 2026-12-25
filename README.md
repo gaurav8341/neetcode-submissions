@@ -259,6 +259,7 @@ Data Structures & Algorithms/
 | [0210-course-schedule-ii](https://github.com/gaurav8341/neetcode-submissions/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/gaurav8341/neetcode-submissions/tree/master/0310-minimum-height-trees) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -266,12 +267,14 @@ Data Structures & Algorithms/
 | [0210-course-schedule-ii](https://github.com/gaurav8341/neetcode-submissions/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/gaurav8341/neetcode-submissions/tree/master/0310-minimum-height-trees) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/gaurav8341/neetcode-submissions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/gaurav8341/neetcode-submissions/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/gaurav8341/neetcode-submissions/tree/master/0310-minimum-height-trees) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gaurav8341/neetcode-submissions/tree/master/1584-min-cost-to-connect-all-points) |
 ## Topological Sort
 |  |
@@ -321,6 +324,7 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Matrix
 |  |
 | ------- |
@@ -329,4 +333,12 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
