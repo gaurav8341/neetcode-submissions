@@ -3,13 +3,11 @@ class Solution:
         freq_map = {}
 
         for i in nums:
-            if i not in freq_map:
-                freq_map[i] = 0
-            freq_map[i] += 1
+            freq_map[i] = freq_map.get(i, 0) + 1
         
         res = []
 
         for key, v in freq_map.items():
-            heapq.heappush(res, (v * -1, key))
+            heapq.heappush(res, (-v, key))
         
         return [heapq.heappop(res)[1] for _ in range(k)]
