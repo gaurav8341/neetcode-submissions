@@ -226,6 +226,7 @@ Data Structures & Algorithms/
 | ------- |
 | [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
 | [1584-min-cost-to-connect-all-points](https://github.com/gaurav8341/neetcode-submissions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/gaurav8341/neetcode-submissions/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
@@ -249,6 +250,7 @@ Data Structures & Algorithms/
 | [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/gaurav8341/neetcode-submissions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/gaurav8341/neetcode-submissions/tree/master/0383-ransom-note) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/gaurav8341/neetcode-submissions/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/gaurav8341/neetcode-submissions/tree/master/3121-count-the-number-of-special-characters-ii) |
@@ -285,12 +287,14 @@ Data Structures & Algorithms/
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/gaurav8341/neetcode-submissions/tree/master/0383-ransom-note) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/gaurav8341/neetcode-submissions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 ## Union-Find
 |  |
 | ------- |
@@ -323,6 +327,7 @@ Data Structures & Algorithms/
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Matrix
@@ -341,4 +346,16 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/gaurav8341/neetcode-submissions/tree/master/0787-cheapest-flights-within-k-stops) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
