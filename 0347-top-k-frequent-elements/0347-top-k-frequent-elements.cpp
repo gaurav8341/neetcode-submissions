@@ -9,17 +9,20 @@ public:
             freq_map[x]++; // *x should work because x is an pointer 
         }
 
-        priority_queue<tuple<int, int>> res; // by default its max heap
-        // priority_queue<tuple<int, int>, vector<tuple<int, int>>, greater<tuple<int, int>> 
+        // priority_queue<tuple<int, int>> res; // by default its max heap
+        priority_queue<tuple<int, int>, vector<tuple<int, int>>, greater<tuple<int, int>>> res; 
         // 1. Template T
         // 2. vector<T>
         // 3. Comparator function
         for(const auto& [key, value]: freq_map){
             res.push({value, key});
+            while(res.size() > k){
+                res.pop();
+            }
         }
 
         vector<int> results;
-        while(k-- > 0 && !res.empty()){
+        while(!res.empty()){
             const auto&[value, key] = res.top();
             results.push_back(key);
             res.pop(); 
