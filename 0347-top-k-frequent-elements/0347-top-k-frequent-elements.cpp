@@ -15,16 +15,22 @@ public:
         // 2. vector<T>
         // 3. Comparator function
         for(const auto& [key, value]: freq_map){
-            res.emplace(value, key); // emplace creates the pair or any other obect in place inside the vector memory instead of creating else where and copying here
-            while(res.size() > k){
+            // res.emplace(value, key); // emplace creates the pair or any other obect in place inside the vector memory instead of creating else where and copying here
+            // while(res.size() > k){
+            //     res.pop();
+            // }
+            if(res.size() < k){
+                res.emplace(value, key);
+            }else if(res.top().first < value){
                 res.pop();
+                res.emplace(value, key);
             }
         }
 
         vector<int> results;
         results.reserve(k);
         while(!res.empty()){
-            const auto&[value, key] = res.top();
+            const auto [value, key] = res.top();
             results.push_back(key);
             res.pop(); 
         }
