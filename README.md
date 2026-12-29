@@ -226,6 +226,7 @@ Data Structures & Algorithms/
 | ------- |
 | [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
+| [0238-product-of-array-except-self](https://github.com/gaurav8341/neetcode-submissions/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
 | [0746-min-cost-climbing-stairs](https://github.com/gaurav8341/neetcode-submissions/tree/master/0746-min-cost-climbing-stairs) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
@@ -360,4 +361,8 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/gaurav8341/neetcode-submissions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
