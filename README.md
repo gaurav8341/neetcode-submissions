@@ -225,6 +225,7 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/gaurav8341/neetcode-submissions/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0198-house-robber](https://github.com/gaurav8341/neetcode-submissions/tree/master/0198-house-robber) |
 | [0238-product-of-array-except-self](https://github.com/gaurav8341/neetcode-submissions/tree/master/0238-product-of-array-except-self) |
@@ -251,6 +252,7 @@ Data Structures & Algorithms/
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/gaurav8341/neetcode-submissions/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/gaurav8341/neetcode-submissions/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/gaurav8341/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/gaurav8341/neetcode-submissions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/gaurav8341/neetcode-submissions/tree/master/0347-top-k-frequent-elements) |
@@ -336,6 +338,7 @@ Data Structures & Algorithms/
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/gaurav8341/neetcode-submissions/tree/master/0036-valid-sudoku) |
 | [0778-swim-in-rising-water](https://github.com/gaurav8341/neetcode-submissions/tree/master/0778-swim-in-rising-water) |
 ## Dijkstra's Algorithm
 |  |
